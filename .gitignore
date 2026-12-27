@@ -1,0 +1,26 @@
+# Keil MDK build output
+**/mdk/debug/
+**/mdk/release/
+**/mdk/*_debug/
+**/mdk/*_release/
+**/mdk/output/
+**/mdk/Objects/
+**/mdk/Listings/
+*.o
+*.d
+*.dep
+*.lnp
+*.lst
+*.map
+*.axf
+*.out
+*.hex
+*.build_log.htm
+
+# Local uVision and debug session files
+*.uvgui.*
+*.uvguix.*
+*.uvoptx.bak
+JLinkLog.txt
+JLinkSettings.ini
+ExtDll.iex
